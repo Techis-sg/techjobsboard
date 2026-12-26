@@ -1,0 +1,60 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-hand: "Kalam", "Architects Daughter", cursive;
+  --font-display: "Architects Daughter", "Kalam", cursive;
+  --color-paper: #fffdf9;
+  --color-ink: #1e1e1e;
+  --color-muted-ink: #6b6b6b;
+  --color-sketch-green: #2f9e44;
+  --color-sketch-green-accent: #37b24d;
+  --color-sketch-green-soft: #e9fbef;
+  --color-sketch-orange: #f08c00;
+  --color-sketch-orange-deep: #e8590c;
+  --color-sketch-blue: #4263eb;
+  --color-sketch-purple: #7048e8;
+
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-border: #1e1e1e;
+  --color-primary: var(--color-sketch-green);
+  --color-primary-foreground: #ffffff;
+  --color-muted: #f4f1ea;
+  --color-muted-foreground: var(--color-muted-ink);
+  --color-card: var(--color-paper);
+  --color-card-foreground: var(--color-ink);
+  --color-accent: var(--color-sketch-green-soft);
+  --color-accent-foreground: var(--color-ink);
+  --color-ring: var(--color-sketch-green);
+}
+
+:root {
+  --radius: 0.75rem;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-hand);
+    /* subtle paper grain */
+    background-image:
+      radial-gradient(rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+      radial-gradient(rgba(0, 0, 0, 0.015) 1px, transparent 1px);
+    background-size: 3px 3px, 7px 7px;
+    background-position: 0 0, 1px 2px;
+  }
+  * {
+    border-color: var(--color-border);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
