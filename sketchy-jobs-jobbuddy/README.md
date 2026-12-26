@@ -89,4 +89,4 @@ sketchy-jobs-dashboard/
 
 ## License
 
-Private project. Update this section if you choose to publish under an open-source license.
+MIT License — see [LICENSE](./LICENSE) for details.
